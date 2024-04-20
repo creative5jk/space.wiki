@@ -8,6 +8,11 @@
 - [WSGI와 Python 2편](https://devocean.sk.com/experts/techBoardDetail.do?ID=165337&boardType=experts&page=&searchData=&subIndex=&idList=)
 - [Python의 http.server와 CGI](https://devocean.sk.com/experts/techBoardDetail.do?ID=165508&boardType=experts&page=&searchData=&subIndex=&idList=)
 
-2. Flask
+2. UWSGI
+- https://uwsgi-docs.readthedocs.io/en/latest/
+- https://www.oss.kr/storage/app/public/oss/31/ce/[uWSGI]%20Solution%20Guide%20V0.96.pdf
+- [uWSGI를 알아보자](https://jakpentest.tistory.com/208)
+
+3. Flask
 - [Flask는 어떻게 동작하는가 1편 (with WSGI)](https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=165543&searchData=&subIndex=)
 - [Flask는 어떻게 동작하는가 2편(with WSGI)](https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=165546&searchData=&subIndex=)

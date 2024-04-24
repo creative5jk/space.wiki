@@ -14,5 +14,5 @@
 - [uWSGI를 알아보자](https://jakpentest.tistory.com/208)
 
 3. Flask
-- [Flask는 어떻게 동작하는가 1편 (with WSGI)](https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=165543&searchData=&subIndex=)
+- [Flask는 어떻게 동작하는가 1편(with WSGI)](https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=165543&searchData=&subIndex=)
 - [Flask는 어떻게 동작하는가 2편(with WSGI)](https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=165546&searchData=&subIndex=)
